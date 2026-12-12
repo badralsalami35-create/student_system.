@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS students_db
+CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+USE students_db;
+
+CREATE TABLE IF NOT EXISTS students (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    image VARCHAR(255) NOT NULL,
+    name VARCHAR(100) NOT NULL,
+    status VARCHAR(20) NOT NULL
+);
